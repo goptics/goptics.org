@@ -1,10 +1,10 @@
 {
   "organization": "goptics",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "trackingSince": "2026-07-29",
-  "totalStars": 353,
+  "totalStars": 352,
   "repositoryCount": 9,
-  "change": 3,
+  "change": 2,
   "trackedDays": 30,
   "repositories": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "name": "varmq",
-      "stars": 210,
+      "stars": 209,
       "url": "https://github.com/goptics/varmq"
     },
     {
@@ -641,6 +641,10 @@
     {
       "date": "2026-12-23",
       "totalStars": 353
+    },
+    {
+      "date": "2026-12-24",
+      "totalStars": 352
     }
   ]
 }
