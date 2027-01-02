@@ -1,11 +1,11 @@
 {
   "organization": "goptics",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "trackingSince": "2026-07-29",
   "totalStars": 353,
   "repositoryCount": 9,
   "change": 2,
-  "trackedDays": 30,
+  "trackedDays": 31,
   "repositories": [
     {
       "name": "benchmarks",
@@ -676,6 +676,10 @@
     },
     {
       "date": "2027-01-01",
+      "totalStars": 353
+    },
+    {
+      "date": "2027-01-02",
       "totalStars": 353
     }
   ]
